@@ -4,6 +4,14 @@ Use the returned id on http://polygons.openstreetmap.fr/?id=62644 for the geoJSO
 
 NPoints show the detail level of the outline.
 
+- ffA1CAA7 is the color of the border with opacity\
+- ddAED1B3 is the color of the outer field with opacity\
+- COORDINATES are the coordinates of innerBoundaryIs and are from geoJSON {geometries.0.coordinates.0.0} as {0}, {1} followed by a space or linebreak\
+{0}, {1}\
+{0}, {1}\
+{0}, {1}
+- do not touch the coordinates of outerBoundaryIs
+
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
@@ -29,7 +37,7 @@ NPoints show the detail level of the outline.
                         <LinearRing>
                             <tessellate>1</tessellate>
                             <coordinates>
-Coordinates from geoJSON
+                                COORDINATES
                             </coordinates>
                         </LinearRing>
                     </innerBoundaryIs>
