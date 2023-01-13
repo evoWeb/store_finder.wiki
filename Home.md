@@ -19,8 +19,7 @@ NPoints show the detail level of the outline.
     <Document>
         <Placemark>
             <name>NAME</name>
-            <visibility>1</visibility>
-            <description><![CDATA[NRW]]></description>
+            <description><![CDATA[NAME]]></description>
 
             <styleUrl>#colors</styleUrl>
             <Style id="colors">
