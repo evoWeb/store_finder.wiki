@@ -1,6 +1,6 @@
-To finde the id of every city use the link https://www.openstreetmap.org/relation/62644
-
-Use the returned id on http://polygons.openstreetmap.fr/?id=62644 for the geoJSON bounding the city.
+Get the geoJSON File https://geodata.ucdavis.edu/gadm/gadm4.1/json/gadm41_DEU_4.json.zip if you need german cities
+Convert it with https://products.aspose.app/gis/conversion/geojson-to-kml to kml
+Search for the wanted city and copy the coordinates from <outerBoundaryIs><LinearRing><coordinates> into the file below.
 
 NPoints show the detail level of the outline.
 
