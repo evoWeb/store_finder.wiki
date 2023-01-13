@@ -1,9 +1,8 @@
-Get the geoJSON File https://geodata.ucdavis.edu/gadm/gadm4.1/json/gadm41_DEU_4.json.zip if you need german cities
-Convert it with https://products.aspose.app/gis/conversion/geojson-to-kml to kml
-Search for the wanted city and copy the coordinates from <outerBoundaryIs><LinearRing><coordinates> into the file below.
+1. Get the geoJSON File https://geodata.ucdavis.edu/gadm/gadm4.1/json/gadm41_DEU_4.json.zip if you need german cities
+2. Convert it with https://products.aspose.app/gis/conversion/geojson-to-kml to kml
+3. Search for the wanted city and copy the coordinates from <outerBoundaryIs><LinearRing><coordinates> into the file below.
 
-NPoints show the detail level of the outline.
-
+KML values are:
 - NAME is the name of the area
 - ffA1CAA7 is the color of the border with opacity
 - ddAED1B3 is the color of the outer field with opacity
