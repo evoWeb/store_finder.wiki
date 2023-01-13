@@ -1,6 +1,6 @@
 1. Get the geoJSON File https://geodata.ucdavis.edu/gadm/gadm4.1/json/gadm41_DEU_4.json.zip if you need german cities
 2. Convert it with https://products.aspose.app/gis/conversion/geojson-to-kml to kml
-3. Search for the wanted city and copy the coordinates from <outerBoundaryIs><LinearRing><coordinates> into the file below.
+3. Search for the wanted city name in <SimpleData name="NAME_3"> and copy the coordinates from <outerBoundaryIs><LinearRing><coordinates> into the file below.
 
 KML values are:
 - NAME is the name of the area
