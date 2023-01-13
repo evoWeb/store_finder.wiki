@@ -4,12 +4,13 @@ Use the returned id on http://polygons.openstreetmap.fr/?id=62644 for the geoJSO
 
 NPoints show the detail level of the outline.
 
+- NAME is the name of the area
 - ffA1CAA7 is the color of the border with opacity
 - ddAED1B3 is the color of the outer field with opacity
 - COORDINATES are the coordinates of innerBoundaryIs and are from geoJSON {geometries.0.coordinates.0.0} as {0}, {1} followed by a space or linebreak\
-{0}, {1}\
-{0}, {1}\
-{0}, {1}
+{0},{1},0\
+{0},{1},0\
+{0},{1},0
 - do not touch the coordinates of outerBoundaryIs
 
 ```
@@ -17,9 +18,10 @@ NPoints show the detail level of the outline.
 <kml xmlns="http://www.opengis.net/kml/2.2">
     <Document>
         <Placemark>
-            <name>Nordrhein-Westfalen</name>
+            <name>NAME</name>
             <visibility>1</visibility>
             <description><![CDATA[NRW]]></description>
+
             <styleUrl>#colors</styleUrl>
             <Style id="colors">
                  <LineStyle>
@@ -30,6 +32,7 @@ NPoints show the detail level of the outline.
                     <color>ddAED1B3</color>
                 </PolyStyle>
             </Style>
+
             <MultiGeometry>
                 <Polygon>
                     <outerBoundaryIs><LinearRing><coordinates>180,85 180,0 180,-85 90,-85 0,-85 -90,-85 -180,-85 -180,0 -180,85 -90,85 0,85 90,85 180,85</coordinates></LinearRing></outerBoundaryIs>
