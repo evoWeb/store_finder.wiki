@@ -35,7 +35,12 @@ NPoints show the detail level of the outline.
 
             <MultiGeometry>
                 <Polygon>
-                    <outerBoundaryIs><LinearRing><coordinates>180,85 180,-85 0,-85 -180,-85 -180,0 -180,85 0,85</coordinates></LinearRing></outerBoundaryIs>
+                    <outerBoundaryIs><LinearRing><coordinates>
+180,85 180,0 180,-85 
+0,-85 
+-180,-85 -180,0 -180,85 
+0,85
+</coordinates></LinearRing></outerBoundaryIs>
                     <innerBoundaryIs>
                         <LinearRing>
                             <tessellate>1</tessellate>
